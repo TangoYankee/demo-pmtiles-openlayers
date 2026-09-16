@@ -1,19 +1,9 @@
-# OpenLayers + Vite
+# Demonstration of PMTiles with OpenLayers
 
-This example demonstrates how the `ol` package can be used with [Vite](https://vitejs.dev/).
+## Quick start
+- ```nvm use```
+- ```npm i```
+- ```npm start```
 
-To get started, run the following (requires Node 14+):
-
-    npx create-ol-app my-app --template vite
-
-Then change into your new `my-app` directory and start a development server (available at http://localhost:5173):
-
-    cd my-app
-    npm start
-
-To generate a build ready for production:
-
-    npm run build
-
-Then deploy the contents of the `dist` directory to your server.  You can also run `npm run serve` to serve the results of the `dist` directory for preview.
-
+## Full tutorial
+[demo-pmtiles-openlayers wiki](https://github.com/TangoYankee/demo-pmtiles-openlayers/wiki/)
